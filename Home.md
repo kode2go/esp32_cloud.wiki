@@ -33,8 +33,8 @@ Step 3: Create Your Flask Application
 Create a directory for your Flask app and navigate to it:
 
 ```
-mkdir flask_csv_api
-cd flask_csv_api
+mkdir flask
+cd flask
 ```
 
 Inside the directory, get repo:
