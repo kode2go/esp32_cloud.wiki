@@ -1,6 +1,10 @@
 Welcome to the esp32_cloud wiki!
 
-# Setup
+# Setup of ESP32 with IDE
+
+https://github.com/kode2go/esp32_home_power_management/wiki
+
+# Setup of VM
 
 Setup simple flask api that reads in csv file setup with nginx on ubuntu vm
 
