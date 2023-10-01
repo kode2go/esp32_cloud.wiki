@@ -44,6 +44,9 @@ git clone https://github.com/kode2go/esp32_cloud.git
 ```
 
 Step 4: Install and Configure Nginx
+
+(Advanced setup: https://github.com/kode2go/nginx_webserver)
+
 Install Nginx:
 
 ```
